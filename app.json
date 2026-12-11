@@ -4,6 +4,7 @@
     "description": "Find your perfect ride with Ryde.",
     "githubUrl": "https://github.com/sanidhyy/uber-clone",
     "slug": "Ryde",
+    "owner": "sanidhyy",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
