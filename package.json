@@ -78,7 +78,7 @@
     "@gorhom/bottom-sheet": "^5.2.14",
     "@neondatabase/serverless": "^0.9.4",
     "@react-navigation/native": "^6.0.2",
-    "@stripe/stripe-react-native": "^0.38.4",
+    "@stripe/stripe-react-native": "^0.88.1",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.2.1",
     "expo": "~51.0.28",
